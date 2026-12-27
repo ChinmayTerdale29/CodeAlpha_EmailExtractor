@@ -1,0 +1,3 @@
+Hello team, please contact rahul@example.com for the project.
+Priya (priya.patil@college.ac.in) will handle testing.
+Send reports to admin@test.org. Again, rahul@example.com is the lead.
